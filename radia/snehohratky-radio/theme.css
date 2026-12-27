@@ -26,7 +26,14 @@ body{
 
     background:rgba(255,255,255,.10);
 
-    border:1px solid rgba(255,255,255,.25);
+    border:1px solid rgba(255,255,255,.28);
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+
+    box-shadow:0 8px 32px rgba(0,0,0,.25);
+
+    border-radius:20px;
 
 }
 
@@ -121,4 +128,23 @@ h1{
 
     color:white;
 
+}
+/* Jemná záře nadpisu a tlačítka */
+
+#mute{
+    transition:all .25s ease;
+}
+
+#mute:hover{
+    background:rgba(255,255,255,.32);
+    box-shadow:0 0 12px rgba(200,235,255,.6);
+}
+
+.play-btn{
+    transition:transform .2s ease, box-shadow .3s ease;
+}
+
+.play-btn:hover{
+    transform:scale(1.06);
+    box-shadow:0 0 20px rgba(200,235,255,.7);
 }
