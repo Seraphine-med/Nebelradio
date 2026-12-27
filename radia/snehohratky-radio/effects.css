@@ -54,48 +54,6 @@ transform:translateX(2%);
 
 }
 
-/* Padající vločky */
-
-.radio::before{
-
-content:"❄ ❅ ❆ ❄ ❅";
-
-position:fixed;
-
-top:-5%;
-
-left:0;
-
-width:100%;
-
-font-size:26px;
-
-letter-spacing:80px;
-
-opacity:.35;
-
-animation:snowFall 15s linear infinite;
-
-pointer-events:none;
-
-}
-
-@keyframes snowFall{
-
-0%{
-
-transform:translateY(-10%);
-
-}
-
-100%{
-
-transform:translateY(120%);
-
-}
-
-}
-
 /* Třpyt */
 
 .player-card{
